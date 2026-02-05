@@ -7,3 +7,6 @@ src/
 notebooks/
 *
 !.gitignore
+.vscode/
+.git
+.env
