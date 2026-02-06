@@ -47,6 +47,7 @@ This project uses **MobileNetV2** for efficient feature extraction and **OpenCV*
 | `dataset/` | Training images (not pushed to GitHub) |
 | `models/` | Saved trained models (`.h5`) |
 | `notebooks/` | EDA and experiments |
+| `exploratory_data_analysis` | EDA |
 | `reports/` | Evaluation outputs, plots |
 | `src/` | Core application code |
 | `config.py` | Paths, constants, hyperparameters |
@@ -59,14 +60,6 @@ This project uses **MobileNetV2** for efficient feature extraction and **OpenCV*
 | `.gitignore` | Ignore datasets, models, cache |
 
 ---
-
-## 🚀 How to Run (from project root)
-
-```bash
-python -m src.train
-python -m src.evaluate
-python -m src.realtime_detect
-
 
 ## 📁 Dataset
 
@@ -111,6 +104,15 @@ DATASET LINK:**https://www.kaggle.com/datasets/ismailnasri20/driver-drowsiness-d
 - Scikit-learn  
 
 ---
+
+## 🚀 How to Run (from project root)
+
+```bash
+python -m src.train
+python -m src.evaluate
+python -m src.realtime_detect
+```
+
 
 ## 📄 License
 
