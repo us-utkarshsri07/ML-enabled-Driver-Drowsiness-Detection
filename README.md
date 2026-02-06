@@ -37,32 +37,36 @@ This project uses **MobileNetV2** for efficient feature extraction and **OpenCV*
 
 ## 📂 Project Structure
 
-ML-enabled-Driver-Drowsiness-Detection/
-│
-├── dataset/
-│ ├── Drowsy/
-│ └── Non_Drowsy/
-│
-├── models/
-│ └── mobilenet_drowsiness.h5
-│
-├── notebooks/
-│ └── exploratory_data_analysis.ipynb
-│
-├── reports/
-│
-├── src/
-│ ├── init.py
-│ ├── config.py
-│ ├── utils.py
-│ ├── train.py
-│ ├── evaluate.py
-│ ├── predict_image.py
-│ └── realtime_detect.py
-│
-├── requirements.txt
-├── README.md
-└── .gitignore
+
+---
+
+## 📌 Structure Explanation
+
+| Folder / File | Purpose |
+|--------------|--------|
+| `dataset/` | Training images (not pushed to GitHub) |
+| `models/` | Saved trained models (`.h5`) |
+| `notebooks/` | EDA and experiments |
+| `reports/` | Evaluation outputs, plots |
+| `src/` | Core application code |
+| `config.py` | Paths, constants, hyperparameters |
+| `utils.py` | Image preprocessing helpers |
+| `train.py` | Model training |
+| `evaluate.py` | Metrics and confusion matrix |
+| `realtime_detect.py` | Webcam-based detection |
+| `requirements.txt` | Dependencies |
+| `README.md` | Project documentation |
+| `.gitignore` | Ignore datasets, models, cache |
+
+---
+
+## 🚀 How to Run (from project root)
+
+```bash
+python -m src.train
+python -m src.evaluate
+python -m src.realtime_detect
+
 
 ## 📁 Dataset
 
@@ -74,6 +78,8 @@ Image augmentation applied:
 - Rotation
 - Brightness variation
 - Horizontal flipping
+
+DATASET LINK:**https://www.kaggle.com/datasets/ismailnasri20/driver-drowsiness-dataset-ddd**
 
 ---
 
